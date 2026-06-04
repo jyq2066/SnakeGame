@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Snake body - a winding path -->
+    <path
+        android:fillColor="#FF00C853"
+        android:pathData="M50,30 L50,22 L70,22 L70,38 L38,38 L38,50 L70,50 L70,62 L38,62 L38,74 L70,74 L70,86 L50,86 L50,78" />
+
+    <!-- Snake head -->
+    <path
+        android:fillColor="#FF00E676"
+        android:pathData="M38,22 L26,22 L26,38 L38,38 Z" />
+
+    <!-- Food dot -->
+    <path
+        android:fillColor="#FFFF5252"
+        android:pathData="M68,24 m-3,0 a3,3 0,1 1,6 0 a3,3 0,1 1,-6 0" />
+</vector>

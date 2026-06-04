@@ -1,0 +1,21 @@
+# Build outputs
+/build/
+/app/build/
+*.apk
+
+# IDE files
+.idea/
+*.iml
+.gradle/
+
+# Local configuration (contains passwords / SDK paths)
+keystore.properties
+local.properties
+snakegame.keystore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Gradle wrapper jar (binary)
+gradle/wrapper/gradle-wrapper.jar

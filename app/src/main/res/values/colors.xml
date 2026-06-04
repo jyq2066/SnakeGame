@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FF1A1A2E</color>
+    <color name="snake_head">#FF00E676</color>
+    <color name="snake_body">#FF00C853</color>
+    <color name="snake_tail">#FF009624</color>
+    <color name="food">#FFFF5252</color>
+    <color name="food_glow">#FFFF8A80</color>
+    <color name="grid_line">#22FFFFFF</color>
+    <color name="score_text">#FFFFFFFF</color>
+    <color name="game_over_bg">#CC000000</color>
+    <color name="game_over_text">#FFFFFFFF</color>
+    <color name="title_text">#FF00E676</color>
+</resources>
